@@ -1,0 +1,28 @@
+# Polyglot project session template
+# Copy to ~/.config/tmuxp/<your-project>.yaml and adjust start_directory
+
+session_name: project
+start_directory: ~/projects/project
+
+windows:
+  - window_name: code
+    focus: true
+    panes:
+      - nvim
+
+  - window_name: agent
+    panes:
+      - claude-code
+
+  - window_name: tests
+    panes:
+      - just test-watch
+
+  - window_name: logs
+    panes:
+      - just logs
+
+  - window_name: shell
+    panes:
+      - shell_command:
+          - ""
